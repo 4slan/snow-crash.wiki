@@ -20,7 +20,7 @@ cat: token: Permission denied
 Seems that token file cannot be read neither by `./level08` not `cat`.
 
 Use `ltrace` to intercept dynamic library calls and system calls executed by the program.
-```shell
+```gdb
 level08@SnowCrash:~$ ltrace ./level08 token
 __libc_start_main(0x8048554, 2, 0xbffff7d4, 0x80486b0, 0x8048720 <unfinished ...>
 strstr("token", "token") = "token"

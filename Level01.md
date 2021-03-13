@@ -21,7 +21,7 @@ As `/etc/passwd` is readable it can be copied.
 level01@SnowCrash:~$ ls -l /etc/passwd
 -rw-r--r-- 1 root root 2477 Mar  5  2016 /etc/passwd
 ```
-
+Copy `/etc/passwd` file from VM on local to further transfer on Kali.
 ```shell
 ┌──$ [~/42/2021/snow-crash]
 └─>  scp -P 4242 level01@192.168.1.64:/etc/passwd .

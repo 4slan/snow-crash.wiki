@@ -10,7 +10,7 @@ flag02@SnowCrash:~$ getflag
 Check flag.Here is your token : kooda2puivaav1idi4f57q8iq
 ```
 ***
-Login as level02.
+Login as `level02`.
 ```shell
 ┌──$ [~/42/2020/snow-crash]
 └─>  ssh 192.168.1.64 -p 4242 -l level02
@@ -77,7 +77,7 @@ So removing all character followed by dot gives:
 
 ```ft_wandr...NDRel.L0L  --->   ft_waNDReL0L```
 
-Login as flag02 and get the flag.
+Login as `flag02` and get the flag.
 ```shell
 level02@SnowCrash:~$ su flag02
 Password: ft_waNDReL0L

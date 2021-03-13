@@ -31,7 +31,7 @@ total 0
 But in the introduction video wandre gives a clu:
 > "FIND this first file who can run only as flag00..."
 
-So, search for files owned by flag00 and redirect stderr to the black hole.
+So, search for files owned by `flag00` and redirect stderr to the black hole.
 ```shell
 level00@SnowCrash:~$ find / -user flag00 -exec ls -l {} \; 2>/dev/null
 ----r--r-- 1 flag00 flag00 15 Mar  5  2016 /usr/sbin/john

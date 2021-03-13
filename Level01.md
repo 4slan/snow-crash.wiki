@@ -37,7 +37,7 @@ kali@localhost's password: kali
 passwd                       100% 2477     2.8MB/s   00:00
 ```
 
-Use **JTR[https://en.wikipedia.org/wiki/John_the_Ripper](¹)** to crack the `/tmp/passwd` file.
+Use **JTR[¹](https://en.wikipedia.org/wiki/John_the_Ripper)** to crack the `/tmp/passwd` file.
 ```shell
 ┌──$ [~/42/2021/snow-crash]
 └─>  ssh kali@localhost -p 2222 /usr/sbin/john --show /tmp/passwd

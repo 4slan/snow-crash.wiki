@@ -27,7 +27,7 @@ level07@SnowCrash:~$ ./level07
 level07
 ```
 Use `ltrace` to intercept dynamic library calls and system calls executed by the program.
-```shell
+```gdb
 level07@SnowCrash:~$ ltrace ./level07
 __libc_start_main(0x8048514, 1, 0xbffff7f4, 0x80485b0, 0x8048620 <unfinished ...>
 getegid() = 2007

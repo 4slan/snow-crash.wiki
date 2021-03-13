@@ -19,7 +19,7 @@ level10@SnowCrash:~$ cat token
 cat: token: Permission denied
 ```
 Use `ltrace` to intercept dynamic library calls and system calls executed by the program.
-```shell
+```gdb
 level10@SnowCrash:~$ ltrace ./level10 token localhost
 __libc_start_main(0x80486d4, 3, 0xbffff7d4, 0x8048970, 0x80489e0 <unfinished ...>
 access("token", 4) = -1

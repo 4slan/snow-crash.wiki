@@ -1,3 +1,20 @@
+### TLTR;
+```shell
+┌──$ [~/42/2020/snow-crash]
+└─>  ssh 192.168.1.64 -p 4242 -l level00
+level00@192.168.1.64's password: level00
+level00@SnowCrash:~$ alias rot11="tr A-Za-z L-ZA-Kl-za-k"
+level00@SnowCrash:~$ cat /usr/sbin/john | rot11
+nottoohardhere
+level00@SnowCrash:~$ su flag00
+Password: nottoohardhere
+Don't forget to launch getflag !
+flag00@SnowCrash:~$ getflag
+Check flag.Here is your token : x24ti5gi3x0ol2eh4esiuxias
+```
+
+***
+
 Login as level00.
 ```shell
 ┌──$ [~/42/2020/snow-crash]

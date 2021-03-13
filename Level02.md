@@ -1,4 +1,5 @@
-TLTR;
+### TLTR;
+```shell
 ┌──$ [~/42/2021/snow-crash]
 └─>  ssh 192.168.1.64 -p 4242 -l level02
 level02@192.168.1.64's password: f2av5il02puano7naaf6adaaf
@@ -7,18 +8,22 @@ Password: ft_waNDReL0L
 Don't forget to launch getflag !
 flag02@SnowCrash:~$ getflag
 Check flag.Here is your token : kooda2puivaav1idi4f57q8iq
-
-
-
-# Login as level02.
+```
+***
+Login as level02.
+```shell
 ┌──$ [~/42/2020/snow-crash]
 └─>  ssh 192.168.1.64 -p 4242 -l level02
 level02@192.168.1.64's password: f2av5il02puano7naaf6adaaf
-# A .pcap file is located in home directory.
-# Pcap files are data files containing the packet data of a network.
+```
+A .pcap file is located in home directory.
+Pcap files are data files containing the packet data of a network.
+```shell
 level02@SnowCrash:~$ ls -l
 total 12
 ----r--r-- 1 flag02  level02 8302 Aug 30  2015 level02.pcap
+```
+Copy
 ┌──$ [~/42/2020/snow-crash]
 └─>  scp -P 4242 level02@192.168.1.64:~/level02.pcap  .
 level02@192.168.1.64's password: f2av5il02puano7naaf6adaaf

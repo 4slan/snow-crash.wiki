@@ -43,6 +43,8 @@ _"You should not reverse this"_ - gives idea that output can be reversed.
 Write a Python script which will subtract index position from each character.
 ```shell
 level09@SnowCrash:~$ vi /tmp/reverse.py
+```
+```python
 #!/usr/bin/python
 import sys
 i = -1

@@ -41,10 +41,8 @@ puts("You should not reverse this"You should not reverse this) = 28
 _"You should not reverse this"_ - gives idea that output can be reversed.
 
 Write a Python script which will subtract index position from each character.
-```shell
-level09@SnowCrash:~$ vi /tmp/reverse.py
-```
 ```python
+level09@SnowCrash:~$ vi /tmp/reverse.py
 #!/usr/bin/python
 import sys
 i = -1

@@ -9,7 +9,7 @@ Check flag.Here is your token : ne2searoevaevoem4ov4ar8ap
 ***
 
 
-Login as level04.
+Login as `level04`.
 ```shell
 ┌──$ [~/42/2020/snow-crash]
 └─>  ssh 192.168.1.64 -p 4242 -l level04

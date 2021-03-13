@@ -4,7 +4,7 @@ Login as level01.
 └─>  ssh 192.168.1.64 -p 4242 -l level01
 level01@192.168.1.64's password: x24ti5gi3x0ol2eh4esiuxias
 ```
-There is no file or binary to exploit in home directory, nor file owned by flag01.
+There is no file or binary to exploit in home directory, nor file owned by `flag01`.
 ```shell
 level01@SnowCrash:~$ ls -l
 total 0
@@ -51,7 +51,7 @@ kali@kali:~$ john --show <(echo 42hDRfypTqqnw)
 ?:abcdefg
 ```
 
-Login as flag01 and get the flag.
+Login as `flag01` and get the flag.
 ```shell
 level01@SnowCrash:~$ su flag01
 Password: abcdefg

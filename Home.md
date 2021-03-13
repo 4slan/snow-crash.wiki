@@ -16,7 +16,7 @@ This project is a modest introduction to the wide world of cyber security. A wor
 
 
 ## Description
-This project is an introduction to computer security. Snow Crash made me discover security in various sub-domains, with a developer-oriented approach. I became familiar with several languages (ASM/Perl/PHP/Lua …), developped a certain logic to understand unknown programs, and became aware of problems linked to simple programming errors.
+This project is an introduction to computer security. Snow Crash made me discover security in various sub-domains, with a developer-oriented approach. I became familiar with several languages ([ASM](https://en.wikipedia.org/wiki/Assembly_language)/[Perl](https://en.wikipedia.org/wiki/Perl)/[PHP](https://en.wikipedia.org/wiki/PHP)/[Lua](https://en.wikipedia.org/wiki/Lua_(programming_language)) …), developped a certain logic to understand unknown programs, and became aware of problems linked to simple programming errors.
 
 
 ## Objectives

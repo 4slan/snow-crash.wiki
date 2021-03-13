@@ -9,7 +9,7 @@ _[There is something wrong ...](https://www.youtube.com/watch?v=qedAzTA8nY8)_
 ## Introduction
 As a developer, I may have to work on software that will be used by hundreds of persons in my career.
 If my software shows some weaknesses, these weaknesses will expose the users through my software.
-It is your duty to understand the different techniques used to exploit these weaknesses in order to spot them and avoid them.
+It is my duty to understand the different techniques used to exploit these weaknesses in order to spot them and avoid them.
 This project is a modest introduction to the wide world of cyber security. A world where I’ll have no margin for errors.
 
 

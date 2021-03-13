@@ -31,7 +31,7 @@ level09@SnowCrash:~$ ./level09 "abcdefghij"
 acegikmoqs
 ```
 Use `ltrace` to intercept dynamic library calls and system calls executed by the program.
-```shell
+```gdb
 level09@SnowCrash:~$ ltrace ./level09 "abcdefghij"
 __libc_start_main(0x80487ce, 2, 0xbffff7d4, 0x8048aa0, 0x8048b10 <unfinished ...>
 ptrace(0, 0, 1, 0, 0xb7e2fe38) = -1

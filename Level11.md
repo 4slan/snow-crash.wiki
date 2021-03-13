@@ -1,4 +1,4 @@
-Login as level11.
+Login as `level11`.
 ```shell
 ┌──$ [~/42/2021/snow-crash]
 └─>  ssh 192.168.1.64 -p 4242 -l level11

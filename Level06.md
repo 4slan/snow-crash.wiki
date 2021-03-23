@@ -20,9 +20,11 @@ Hello World!
 
 `preg_replace` - usage together with the `/e` modifier was quite common among PHP-based scripts, apps and interfaces until few years ago.
 
+> The '/e' modifier actually allows us to evaluate the second argument as a PHP expression.[¹](http://www.madirish.net/402)
+
 `preg_replace($pattern, $replacement, $subject)`
 
-[Exploiting PHP PCRE Functions](http://www.madirish.net/402)
+
 
 It is possible to execute shell in PHP with backticks.
 

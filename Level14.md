@@ -138,9 +138,9 @@ Breakpoint 9 at 0x8048aae
 Continuing.
 
 Breakpoint 9, 0x08048aae in main ()
-(gdb) print 0x10 + $esp
+(gdb) print 0x10 + $esp     # Get the address to where set the value
 $1 = (void *) 0xbffff630
-(gdb) set *0xbffff630=0xff
+(gdb) set *0xbffff630=0xff  # Set the value on 0x10 + $esp
 (gdb) break *0x08048acd
 Breakpoint 10 at 0x8048acd
 (gdb) continue

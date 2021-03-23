@@ -52,6 +52,8 @@ level00@SnowCrash:~$ alias rot11="tr A-Za-z L-ZA-Kl-za-k"
 level00@SnowCrash:~$ cat /usr/sbin/john | rot11
 nottoohardhere
 ```
+> `A-Za-z L-ZA-Kl-za-k == ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz LMNOPQRSTUVWXYZABCDEFGHIJKlmnopqrstuvwxyzabcdefghijk`
+
 Login as `flag00` and get the flag.
 ```shell
 level00@SnowCrash:~$ su flag00

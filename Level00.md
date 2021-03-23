@@ -3,8 +3,8 @@
 ┌──$ [~/42/2020/snow-crash]
 └─>  ssh 192.168.1.64 -p 4242 -l level00
 level00@192.168.1.64's password: level00
-level00@SnowCrash:~$ alias rot11="tr A-Za-z L-ZA-Kl-za-k"
-level00@SnowCrash:~$ cat /usr/sbin/john | rot11
+level00@SnowCrash:~$ alias rot15="tr A-Za-z L-ZA-Kl-za-k"
+level00@SnowCrash:~$ cat /usr/sbin/john | rot15
 nottoohardhere
 level00@SnowCrash:~$ su flag00
 Password: nottoohardhere
@@ -40,14 +40,14 @@ level00@SnowCrash:~$ cat /usr/sbin/john
 cdiiddwpgswtgt
 ```
 Looks like that string is encrypted.
-Rotate text by replacing current `char` to `char + 11` (ROT11).
+Rotate text by replacing current `char` to `char + 15` (ROT15).
 ```
+PQRSTUVWXYZABCDEFGHIJKLMNO
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
-LMNOPQRSTUVWXYZABCDEFGHIJK
 ```
 ```shell
-level00@SnowCrash:~$ alias rot11="tr A-Za-z L-ZA-Kl-za-k"
-level00@SnowCrash:~$ cat /usr/sbin/john | rot11
+level00@SnowCrash:~$ alias rot15="tr A-Za-z L-ZA-Kl-za-k"
+level00@SnowCrash:~$ cat /usr/sbin/john | rot15
 nottoohardhere
 ```
 Login as `flag00` and get the flag.

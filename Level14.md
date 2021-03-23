@@ -51,6 +51,10 @@ Check flag.Here is your token : 7QiHafiNa3HVozsaXkawuYrTstxbpABHD8CPnHJ
 ```
 
 
+***
+
+Another solution using GDB:
+
 ```gdb
 level14@SnowCrash:~$ gdb /bin/getflag
 GNU gdb (Ubuntu/Linaro 7.4-2012.04-0ubuntu2.1) 7.4-2012.04

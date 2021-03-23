@@ -20,6 +20,8 @@ Hello World!
 
 `preg_replace` - usage together with the `/e` modifier was quite common among PHP-based scripts, apps and interfaces until few years ago.
 
+[Exploiting PHP PCRE Functions](http://www.madirish.net/402)
+
 It is possible to execute shell in PHP with backticks.
 
 

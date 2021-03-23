@@ -40,7 +40,7 @@ level00@SnowCrash:~$ cat /usr/sbin/john
 cdiiddwpgswtgt
 ```
 Looks like that string is encrypted.
-Rotate text by replacing current `char` to `char + 15` (ROT11).
+Rotate text by replacing current `char` to `char + 11` (ROT11).
 
 _To find out proper shift, a brute-force attack can be done using [Dcode.fr](https://www.dcode.fr/caesar-cipher)_
 ```

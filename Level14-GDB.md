@@ -70,7 +70,7 @@ For bug reporting instructions, please see:
 <http://bugs.launchpad.net/gdb-linaro/>...
 Reading symbols from /bin/getflag...(no debugging symbols found)...done.
 ```
-Breaks on the first instruction, `main()`, after the function prologue[¹](https://en.wikipedia.org/wiki/Function_prologue) and run the program.
+Breaks on the first instruction, `main()`, after the function prologue[¹](https://en.wikipedia.org/wiki/Function_prologue), run the program and disassemble main function.
 ```gdb
 (gdb) break main
 Breakpoint 1 at 0x804894a
@@ -78,11 +78,7 @@ Breakpoint 1 at 0x804894a
 Starting program: /bin/getflag
 
 Breakpoint 1, 0x0804894a in main ()
-```
-Disassemble 
-
-```gdb
-(gdb) disassemble
+(gdb) disassemble main
 Dump of assembler code for function main:
    0x08048946 <+0>:	push   %ebp
    0x08048947 <+1>:	mov    %esp,%ebp

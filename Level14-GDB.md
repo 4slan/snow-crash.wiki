@@ -143,27 +143,49 @@ As it is already set to 0, continue until jump on line 164.
 (gdb) until
 0x080489ea in main ()
 ```
-
+On line 186 there is a `JLE` to line 238. Break on line 184 and check that `eax` is less than 0. Then continue flow until jump to line 238.
+```gdb
+(gdb) disassemble
+[...]
+=> 0x080489ea <+164>:	movl   $0x0,0x4(%esp)
+   0x080489f2 <+172>:	movl   $0x8048ff6,(%esp)
+   0x080489f9 <+179>:	call   0x8048500 <open@plt>
+   0x080489fe <+184>:	test   %eax,%eax
+   0x08048a00 <+186>:	jle    0x8048a34 <main+238>
+[...]
 (gdb) break *0x080489fe
 Breakpoint 4 at 0x80489fe
 (gdb) continue
 Continuing.
 
 Breakpoint 4, 0x080489fe in main ()
-(gdb) until
+(gdb) print $eax
+$3 = -1
+(gdb) break *0x8048a34
 0x08048a00 in main ()
-(gdb) until
-0x08048a34 in main ()
-(gdb) break *0x08048a4c
-Breakpoint 5 at 0x8048a4c
 (gdb) continue
 Continuing.
 
-Breakpoint 5, 0x08048a4c in main ()
-(gdb) until
-0x08048a51 in main ()
-(gdb) until
-0x08048e88 in main ()
+Breakpoint 5, 0x08048a34 in main ()
+```
+
+On line 267, there is a `JNE` to line 1346. Break on line 262 and check if result of `CMPL` is non equal to 0.
+```gdb
+(gdb) disassemble
+[...]
+=> 0x08048a34 <+238>:	movl   $0x0,0x4(%esp)
+   0x08048a3c <+246>:	movl   $0x8049009,(%esp)
+   0x08048a43 <+253>:	call   0x804871c <syscall_open>
+   0x08048a48 <+258>:	mov    %eax,0x14(%esp)
+   0x08048a4c <+262>:	cmpl   $0xffffffff,0x14(%esp)
+   0x08048a51 <+267>:	jne    0x8048e88 <main+1346>
+[...]
+(gdb) break *0x08048a4c
+Breakpoint 6 at 0x8048a4c
+(gdb) continue
+Continuing.
+```
+```gdb
 (gdb) break *0x08048ea5
 Breakpoint 6 at 0x8048ea5
 (gdb) continue

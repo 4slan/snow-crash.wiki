@@ -69,12 +69,41 @@ This GDB was configured as "i686-linux-gnu".
 For bug reporting instructions, please see:
 <http://bugs.launchpad.net/gdb-linaro/>...
 Reading symbols from /bin/getflag...(no debugging symbols found)...done.
+```
+Breaks on the first instruction, `main()`, after the function prologue[¹](https://en.wikipedia.org/wiki/Function_prologue) and run the program.
+```gdb
 (gdb) break main
 Breakpoint 1 at 0x804894a
 (gdb) run
 Starting program: /bin/getflag
 
 Breakpoint 1, 0x0804894a in main ()
+```
+Disassemble 
+
+```gdb
+(gdb) disassemble
+Dump of assembler code for function main:
+   0x08048946 <+0>:	push   %ebp
+   0x08048947 <+1>:	mov    %esp,%ebp
+   0x08048949 <+3>:	push   %ebx
+=> 0x0804894a <+4>:	and    $0xfffffff0,%esp
+   0x0804894d <+7>:	sub    $0x120,%esp
+   0x08048953 <+13>:	mov    %gs:0x14,%eax
+   0x08048959 <+19>:	mov    %eax,0x11c(%esp)
+   0x08048960 <+26>:	xor    %eax,%eax
+   0x08048962 <+28>:	movl   $0x0,0x10(%esp)
+   0x0804896a <+36>:	movl   $0x0,0xc(%esp)
+   0x08048972 <+44>:	movl   $0x1,0x8(%esp)
+   0x0804897a <+52>:	movl   $0x0,0x4(%esp)
+   0x08048982 <+60>:	movl   $0x0,(%esp)
+   0x08048989 <+67>:	call   0x8048540 <ptrace@plt>
+   0x0804898e <+72>:	test   %eax,%eax
+   0x08048990 <+74>:	jns    0x80489a8 <main+98>
+```
+At the 74 line there is a `JNS` to line 98. Before this condition is evaluated, the value of `eax` should be modified.<br>
+So, break on `test` instruction and set the value of `eax` to non-negative value.
+```gdb
 (gdb) break *0x0804898e
 Breakpoint 2 at 0x804898e
 (gdb) continue
@@ -86,16 +115,39 @@ Breakpoint 2, 0x0804898e in main ()
 0x08048990 in main ()
 (gdb) until
 0x080489a8 in main ()
+```
+On line 112, there is a `JE` to 164. `eax` should be 0.
+```gdb
+(gdb) disassemble
+[...]
+=> 0x080489a8 <+98>:	movl   $0x8048fc4,(%esp)
+   0x080489af <+105>:	call   0x80484d0 <getenv@plt>
+   0x080489b4 <+110>:	test   %eax,%eax
+   0x080489b6 <+112>:	je     0x80489ea <main+164>
+[...]
+```
+Break on line 110 to check value of `eax`.
+```gdb
 (gdb) break *0x080489b4
 Breakpoint 3 at 0x80489b4
 (gdb) continue
 Continuing.
 
 Breakpoint 3, 0x080489b4 in main ()
+```
+Check value of `eax`.
+```gdb
+(gdb) print $eax
+$1 = 0
+```
+As it is already set to 0, continue until jump on line 164.
+```gdb
 (gdb) until
 0x080489b6 in main ()
 (gdb) until
 0x080489ea in main ()
+```
+
 (gdb) break *0x080489fe
 Breakpoint 4 at 0x80489fe
 (gdb) continue

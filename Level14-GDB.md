@@ -143,7 +143,8 @@ As it is already set to 0, continue until jump on line 164.
 (gdb) until
 0x080489ea in main ()
 ```
-On line 186 there is a `JLE` to line 238. Break on line 184 and check that `eax` is less than 0. Then continue flow until jump to line 238.
+On line 186 there is a `JLE` to line 238. Break on line 184 and check that `eax` is less than 0.<br>
+Then continue flow until jump to line 238.
 ```gdb
 (gdb) disassemble
 [...]

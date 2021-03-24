@@ -49,7 +49,14 @@ Check flag.Here is your token : 7QiHafiNa3HVozsaXkawuYrTstxbpABHD8CPnHJ
 ***
 
 
+Login as `level14`.
+```shell
+┌──$ [~/42/2021/snow-crash]
+└─>  ssh 192.168.1.64 -p 4242 -l level14
+level14@192.168.1.64's password: 2A31L79asukciNyi8uppkEuSx
+```
 
+Run `getflag` under `gdb`.
 ```gdb
 level14@SnowCrash:~$ gdb /bin/getflag
 GNU gdb (Ubuntu/Linaro 7.4-2012.04-0ubuntu2.1) 7.4-2012.04
